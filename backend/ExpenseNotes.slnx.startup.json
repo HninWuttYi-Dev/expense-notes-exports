@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "mode": "single",
+  "single": "ExpenseNotes.Api/ExpenseNotes.Api.csproj",
+  "projects": [
+    {
+      "project": "ExpenseNotes.Api/ExpenseNotes.Api.csproj",
+      "action": "debug",
+      "framework": "net10.0",
+      "profile": "http",
+      "openBrowser": true
+    },
+    {
+      "project": "ExpensesNotes.Domain/ExpensesNotes.Domain.csproj",
+      "action": "none",
+      "framework": "net10.0",
+      "profile": "",
+      "openBrowser": false
+    },
+    {
+      "project": "ExpensesNotes.Database/ExpensesNotes.Database.csproj",
+      "action": "none",
+      "framework": "net10.0",
+      "profile": "",
+      "openBrowser": false
+    },
+    {
+      "kind": "web",
+      "script": "dev",
+      "packageManager": "npm",
+      "project": "../frontend/package.json",
+      "action": "none",
+      "framework": "",
+      "profile": "",
+      "openBrowser": false
+    }
+  ]
+}

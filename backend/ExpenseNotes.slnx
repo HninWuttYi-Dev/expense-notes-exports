@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ExpenseNotes.Api/ExpenseNotes.Api.csproj" />
+  <Project Path="ExpensesNotes.Domain/ExpensesNotes.Domain.csproj" />
+  <Project Path="ExpensesNotes.Database/ExpensesNotes.Database.csproj" />
+</Solution>
