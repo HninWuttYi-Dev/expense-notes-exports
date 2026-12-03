@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+.vs/
+
+# Node / Vite
+node_modules/
+dist/
+.env
+.env.local
+
+# OS / Editors
+.DS_Store
+Thumbs.db
