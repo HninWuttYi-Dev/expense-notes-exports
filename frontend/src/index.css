@@ -1,0 +1,167 @@
+:root {
+  color: #1f2937;
+  background-color: #f8f5ec;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f8f5ec;
+  background-image:
+    radial-gradient(#d8d1c2 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.page-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 2.5rem;
+}
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 1.85rem;
+  line-height: 1.15;
+}
+
+.page-subtitle {
+  margin: 0.25rem 0 0;
+  color: #57534e;
+  font-size: 0.9rem;
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section-heading {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  align-items: end;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #292524;
+}
+
+.error-banner {
+  padding: 0.55rem 0.75rem;
+  border: 2px solid #b91c1c;
+  background-color: #fef2f2;
+  color: #991b1b;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.expense-table th,
+.expense-table td {
+  text-align: left;
+  padding: 0.65rem 0.55rem;
+  border-bottom: 1px dashed #d6d3d1;
+  vertical-align: middle;
+}
+
+.expense-table th {
+  font-weight: 700;
+  color: #44403c;
+  border-bottom: 2px solid #292524;
+}
+
+.amount-cell {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.date-cell {
+  white-space: nowrap;
+  color: #57534e;
+}
+
+.note-cell {
+  color: #57534e;
+  max-width: 240px;
+}
+
+.pagination-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #d6d3d1;
+}
+
+.pagination-info {
+  font-size: 0.9rem;
+  color: #44403c;
+  font-weight: 600;
+}
+
+.center-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 2rem 1rem;
+  color: #57534e;
+}
